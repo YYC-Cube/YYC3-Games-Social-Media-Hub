@@ -1,0 +1,10 @@
+{
+  "description": "Explore 500+ games, including Roblox, alongside TikTok-style videos, Snapchat-inspired social sharing, and YouTube-like entertainment in one hub.",
+  "robots": {
+    "index": false
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
