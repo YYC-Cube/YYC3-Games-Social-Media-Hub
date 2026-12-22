@@ -20,6 +20,7 @@
 [![Contributing](https://img.shields.io/badge/contributions-welcome-orange)](CONTRIBUTING.md)
 [![Code of Conduct](https://img.shields.io/badge/code_of_conduct-required-red)](CODE_OF_CONDUCT.md)
 [![Security Policy](https://img.shields.io/badge/security-policy-blueviolet)](SECURITY.md)
+[![Coverage](https://img.shields.io/badge/coverage-83%25-brightgreen)](./vitest.config.ts) <!-- yyc3:coverage-badge -->
 
 Playroom — 游戏与社交聚合门户原型：数百款网页游戏（js13kGames 存档 + 官方热门游戏）的发现、搜索、分类与收藏管理，并集成 TikTok / Snapchat / YouTube 社交入口。Developed by **YYC³ Team** · YYC³ (YanYuCloudCube™).
 
