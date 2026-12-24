@@ -1,10 +1,15 @@
 {
-  "description": "Explore 500+ games, including Roblox, alongside TikTok-style videos, Snapchat-inspired social sharing, and YouTube-like entertainment in one hub.",
+  "description": "聚合 500+ 游戏与短视频、社交分享和游戏探索的互动社区。",
   "robots": {
     "index": false
   },
   "accessibility": {
     "addBypassLinks": false,
     "ignoreReducedMotion": false
+  },
+  "title": "YYC³ 游戏社交中心",
+  "language": "zh-CN",
+  "icons": {
+    "icon": "/yyc3-icons/favicon/favicon.ico"
   }
 }
